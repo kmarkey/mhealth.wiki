@@ -1,6 +1,6 @@
 Welcome to the mhealth wiki!
 
-Here's an overview of what we've done so far on this project.
+Here's an overview of what's been done so far on this project.
 
 ## Mental Health Today
 * 40% of U.S. adults reported struggling with mental health or substance use
