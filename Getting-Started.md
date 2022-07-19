@@ -27,6 +27,6 @@ figs/plot1.png/" alt="drawing" width="200"/>
 
 <img src="ttps://user-images.githubusercontent.com/75499709/179860814-3272117e-670b-4ba0-b81d-c1e7d5ba3bdd.png" alt="drawing" width="200"/>
 
-![plot1](https://user-images.githubusercontent.com/75499709/179860814-3272117e-670b-4ba0-b81d-c1e7d5ba3bdd.png)
+| This text goes here | ![plot1](https://user-images.githubusercontent.com/75499709/179860814-3272117e-670b-4ba0-b81d-c1e7d5ba3bdd.png) |
 
 
